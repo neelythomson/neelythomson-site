@@ -25,14 +25,20 @@ const phases = [
   },
 ];
 
-export default function Phases() {
+export default function Phases({
+  label = "The ninety days",
+  heading = "Four phases, and the hours it costs you.",
+}: {
+  label?: string;
+  heading?: string;
+}) {
   return (
     <section id="ninety" className="scroll-mt-20 border-t border-rule px-6 pt-24 pb-20 sm:px-10 sm:pt-28 sm:pb-24">
       <div className="mx-auto max-w-[960px]">
-        <p className="label mb-8">The ninety days</p>
+        <p className="label mb-8">{label}</p>
 
         <h2 className="display-sm max-w-[22ch] text-[clamp(1.9rem,3.4vw,2.9rem)]">
-          Four phases, and the hours it costs you.
+          {heading}
         </h2>
 
         <div className="mt-11">

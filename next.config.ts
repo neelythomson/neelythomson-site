@@ -43,6 +43,12 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // The essay share images are drawn at request time, so the fonts they read
+  // from disk have to be traced into the function. Without this the route
+  // throws ENOENT in production and every essay link shares with no image.
+  outputFileTracingIncludes: {
+    "/writing/**": ["./src/lib/og-fonts/*"],
+  },
   async redirects() {
     return [
       // Slugs a draft of the case studies briefly used. Nothing should link to

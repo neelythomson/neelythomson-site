@@ -8,9 +8,9 @@ import Byline from "@/components/Byline";
 import Phases from "@/components/Phases";
 import Keeps from "@/components/Keeps";
 
-const TITLE = "What Is a Marketing Engine? The Three Layers, Defined";
+const TITLE = "What Is a Marketing Engine? The Three Layers and How to Build One";
 const DESCRIPTION =
-  "What a marketing engine is, the three layers it is made of, and a five-question test to see if you have one. By a fractional CMO who builds them in ninety days and hands them to your team.";
+  "A marketing engine is the set of systems that decide what marketing makes, for whom, and whether it produced pipeline. The three layers, how to build one, and a five-question test.";
 const URL = "https://neelythomson.com/marketing-engine";
 
 export const metadata: Metadata = {
@@ -115,7 +115,7 @@ const jsonLd = {
       description: DESCRIPTION,
       url: URL,
       datePublished: "2026-09-02T12:00:00-05:00",
-      dateModified: "2026-11-07T12:00:00-05:00",
+      dateModified: "2026-11-30T12:00:00-05:00",
       image: [`${URL}/opengraph-image`],
       author: { "@id": "https://neelythomson.com/#person" },
       publisher: { "@id": "https://neelythomson.com/#person" },
@@ -177,7 +177,7 @@ export default function MarketingEngine() {
               pipeline, why sales and marketing argue about lead credit, and why
               the AI tools that were supposed to help made the queue longer.
             </p>
-            <Byline date="2026-11-07" label="Updated" className="mt-6" />
+            <Byline date="2026-11-30" label="Updated" className="mt-6" />
             <ReadNext
               className="mt-8"
               next={{
@@ -267,7 +267,7 @@ export default function MarketingEngine() {
           </div>
         </section>
 
-        <Phases />
+        <Phases label="How to build one" heading="How to build a marketing engine: four phases, ninety days." />
         <Keeps />
 
         <section className="border-t border-rule px-6 pt-24 pb-20 sm:px-10 sm:pt-28 sm:pb-24">
