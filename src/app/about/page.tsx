@@ -41,7 +41,7 @@ const jsonLd = {
 const track = [
   {
     v: "Independent",
-    r: "Fractional CMO for regulated B2B software.",
+    r: "Fractional CMO for B2B software startups.",
   },
   {
     v: "B2B fintech payments",
