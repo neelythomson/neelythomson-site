@@ -28,9 +28,9 @@ export const caseStudies: CaseStudyData[] = [
     slug: "fintech-payments",
     n: "01",
     title: "A marketing engine, built under fintech regulation",
-    metaTitle: "Case Study: AI Marketing Engine Under NACHA and CFPB Regulation",
+    metaTitle: "Case Study: AI Marketing Engine Under NACHA and CFPB",
     description:
-      "How a B2B fintech payments platform cut manual campaign work 60 percent, reached 5:1 LTV:CAC, and lifted MQL-to-opportunity conversion 15 percent with compliance built into the workflow.",
+      "How a B2B fintech payments platform cut manual campaign work 60 percent and reached 5:1 LTV:CAC with compliance built into the workflow.",
     facts: [
       { k: "Company", v: "B2B fintech payments platform" },
       { k: "Annual marketing budget", v: "About $2M" },
@@ -76,9 +76,9 @@ export const caseStudies: CaseStudyData[] = [
     slug: "nonprofit-partnerships",
     n: "02",
     title: "An engine for the B2B side of a $70M marketing organization",
-    metaTitle: "Case Study: B2B Partnership Engine Inside a $70M Nonprofit",
+    metaTitle: "Case Study: B2B Partnership Engine in a $70M Nonprofit",
     description:
-      "How a national nonprofit's corporate and institutional partnership team grew net-new lead acquisition 15 percent and partner engagement 75 percent by wiring campaigns to CRM relationship data.",
+      "How a national nonprofit's partnership team grew net-new leads 15 percent and partner engagement 75 percent by wiring campaigns to CRM data.",
     facts: [
       { k: "Organization", v: "National nonprofit" },
       { k: "Annual marketing budget", v: "$70M" },
@@ -119,9 +119,9 @@ export const caseStudies: CaseStudyData[] = [
     slug: "enterprise-abm",
     n: "03",
     title: "Enterprise ABM, built on a lean budget",
-    metaTitle: "Case Study: Full-Lifecycle Enterprise ABM Program on a Lean Budget",
+    metaTitle: "Case Study: Enterprise ABM Program on a Lean Budget",
     description:
-      "How a technology services firm replaced broad-market marketing with a named-account ABM motion its own team could run: redefined ICP, executive communications, and direct mail.",
+      "How a technology services firm replaced broad-market marketing with a named-account ABM motion its own team could run.",
     facts: [
       { k: "Company", v: "Technology services firm" },
       { k: "Annual marketing budget", v: "Lean, with no room for volume plays" },

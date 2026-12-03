@@ -7,14 +7,14 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "The Sales and Marketing SLA for a Startup: Five Clauses on One Page";
+const TITLE = "The Sales and Marketing SLA for Startups: Five Clauses";
 const DESCRIPTION =
-  "A sales and marketing SLA for a 10 to 40 person software startup: what it is, the five clauses (lead definition, marketing's volume commitment, sales response time, feedback and recycling, the review cadence), what each one prevents, and how to get it signed.";
+  "A sales and marketing SLA for a 10 to 40 person software startup: the five clauses, what each one prevents, and how to get it signed.";
 const URL = "https://neelythomson.com/sales-marketing-sla-startup";
 const PUBLISHED = "2026-11-07";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {
@@ -331,6 +331,10 @@ export default function SalesMarketingSla() {
               , and the full guide to the first hire is{" "}
               <a href="/first-marketing-hire" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
                 here
+              </a>
+              . The budget the volume commitment is sized against is{" "}
+              <a href="/startup-marketing-budget-by-quarter" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                the budget by quarter
               </a>
               .
             </p>

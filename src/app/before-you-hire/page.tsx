@@ -8,13 +8,13 @@ import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 import JdScorecard from "@/components/JdScorecard";
 
-const TITLE = "Before You Hire a Head of Marketing: Build the Function First";
+const TITLE = "Before You Hire a Head of Marketing, Build the Function";
 const DESCRIPTION =
   "Hiring a Head of Marketing? Build the function first so the hire inherits a system. What to decide before the job post, and where The First Hire Plan fits.";
 const URL = "https://neelythomson.com/before-you-hire";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

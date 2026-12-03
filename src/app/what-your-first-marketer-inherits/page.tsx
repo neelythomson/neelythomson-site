@@ -7,14 +7,14 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "What Your First Marketer Should Inherit on Day One: A Checklist";
+const TITLE = "What Your First Marketer Should Inherit on Day One";
 const DESCRIPTION =
-  "The six things a startup's first marketing hire should inherit on day one, what each one is, what the first ninety days look like without it, and how to put each in place before the hire starts.";
+  "The six things a startup's first marketing hire should inherit on day one, what happens without each, and how to put them in place before the start date.";
 const URL = "https://neelythomson.com/what-your-first-marketer-inherits";
 const PUBLISHED = "2026-11-07";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

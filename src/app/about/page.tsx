@@ -7,9 +7,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
-const TITLE = "About Neely Thomson: Marketing Functions for Software Startups";
+const TITLE = "About Neely Thomson: Marketing Functions for Startups";
 const DESCRIPTION =
-  "Twenty years running marketing for technology companies, most recently as Head of Marketing at a fintech. Now Neely Thomson builds marketing functions for software startups.";
+  "Twenty years running marketing for technology companies, most recently as Head of Marketing at a fintech. Now she builds marketing functions for startups.";
 const URL = "https://neelythomson.com/about";
 
 export const metadata: Metadata = {

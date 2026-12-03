@@ -7,14 +7,14 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "Startup Marketing Budget by Quarter: Benchmarks and a Template";
+const TITLE = "Startup Marketing Budget by Quarter: Benchmarks and Template";
 const DESCRIPTION =
-  "How much a software startup should budget for marketing, as a share of ARR or raise from named sources, how to split it between people, programs and tools, and a quarter-by-quarter template for the first year.";
+  "How much a software startup should budget for marketing, how to split it between people, programs and tools, and a quarter-by-quarter template.";
 const URL = "https://neelythomson.com/startup-marketing-budget-by-quarter";
 const PUBLISHED = "2026-11-07";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {
@@ -344,6 +344,10 @@ export default function BudgetByQuarter() {
               , and the day-one checklist is{" "}
               <a href="/what-your-first-marketer-inherits" className="border-b border-white/40 pb-px text-white transition-colors hover:border-white">
                 here
+              </a>
+              . The agreement that makes the spend accountable is{" "}
+              <a href="/sales-marketing-sla-startup" className="border-b border-white/40 pb-px text-white transition-colors hover:border-white">
+                the sales and marketing SLA
               </a>
               .
             </p>

@@ -8,13 +8,13 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "The First Hire Plan: Design the Marketing Function Before You Hire";
+const TITLE = "The First Hire Plan: Before Your First Marketing Hire";
 const DESCRIPTION =
-  "Six weeks, before your first marketing hire: the role and its level, the twelve-month plan, the budget, the stack, the sales-marketing SLA and the scoreboard.";
+  "Six weeks, before your first marketing hire: the role and its level, the twelve-month plan, the budget, the stack, the sales-marketing SLA, the scoreboard.";
 const URL = "https://neelythomson.com/first-hire-plan";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {
@@ -241,6 +241,26 @@ export default function FirstHirePlan() {
               <span className="mx-2">·</span>
               <a href="/before-you-hire" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
                 Hiring a Head of Marketing? Build the function first
+              </a>
+              <span className="mx-2">·</span>
+              <a href="/head-of-marketing-vs-marketing-manager" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                Head of marketing, or marketing manager
+              </a>
+              <span className="mx-2">·</span>
+              <a href="/what-your-first-marketer-inherits" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                What your first marketer inherits
+              </a>
+              <span className="mx-2">·</span>
+              <a href="/startup-marketing-budget-by-quarter" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                Marketing budget by quarter
+              </a>
+              <span className="mx-2">·</span>
+              <a href="/sales-marketing-sla-startup" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                The sales and marketing SLA
+              </a>
+              <span className="mx-2">·</span>
+              <a href="/scorecard" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">
+                Job posting scorecard
               </a>
             </p>
           </div>

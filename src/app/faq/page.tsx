@@ -7,7 +7,7 @@ import Byline from "@/components/Byline";
 
 const TITLE = "Fractional CMO FAQ: How the Engagement Works";
 const DESCRIPTION =
-  "Thirty-three plain answers on hiring a fractional CMO: what it costs, what AI-native means in a regulated company, and how a 90-day build differs from a retainer.";
+  "Thirty-three plain answers on hiring a fractional CMO: cost, what AI-native means in a regulated company, and how a 90-day build differs from a retainer.";
 
 export const metadata: Metadata = {
   title: TITLE,

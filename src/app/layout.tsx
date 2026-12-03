@@ -92,6 +92,7 @@ const jsonLd = {
       mainEntityOfPage: "https://neelythomson.com/about",
       image: "https://neelythomson.com/neely-thomson.jpg",
       jobTitle: "Fractional CMO for B2B Software Startups",
+      homeLocation: { "@type": "Place", name: "Atlanta, Georgia", address: { "@type": "PostalAddress", addressLocality: "Atlanta", addressRegion: "GA", addressCountry: "US" } },
       description:
         "Builds revenue-generating marketing functions for software startups, before the first marketing hire (The First Hire Plan) or after it (The Diagnostic, then The Marketing Engine), and hands them to the person who runs them. Most work is in regulated software: fintech, healthtech, edtech, govtech. Twenty years running marketing for technology companies, including AI marketing under NACHA and CFPB.",
       knowsAbout: [

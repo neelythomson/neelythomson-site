@@ -7,14 +7,14 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "Your First Marketing Hire: When, Who, and What They Should Inherit";
+const TITLE = "Your First Marketing Hire: When, Who, and What They Inherit";
 const DESCRIPTION =
-  "A founder's guide to the first marketing hire at a software startup: the three moments it becomes necessary, what to decide before the posting, which role to hire, and what the hire should inherit on day one.";
+  "A founder's guide to the first marketing hire at a software startup: when it becomes necessary, which role to hire, and what the hire should inherit.";
 const URL = "https://neelythomson.com/first-marketing-hire";
 const PUBLISHED = "2026-11-07";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

@@ -9,14 +9,14 @@ import ReadNext from "@/components/ReadNext";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "Head of Marketing vs Marketing Manager: Which First Hire a Startup Needs";
+const TITLE = "Head of Marketing vs Marketing Manager: Which to Hire First";
 const DESCRIPTION =
-  "The difference between a head of marketing and a marketing manager at a software startup: scope, level, what each runs in year one, and a decision rule for which to hire first.";
+  "Head of marketing or marketing manager at a software startup: scope, level, what each runs in year one, and a decision rule for which to hire first.";
 const URL = "https://neelythomson.com/head-of-marketing-vs-marketing-manager";
 const PUBLISHED = "2026-11-07";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

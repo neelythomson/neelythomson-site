@@ -8,13 +8,13 @@ import Byline from "@/components/Byline";
 import Phases from "@/components/Phases";
 import Keeps from "@/components/Keeps";
 
-const TITLE = "What Is a Marketing Engine? The Three Layers and How to Build One";
+const TITLE = "What Is a Marketing Engine? Three Layers, How to Build One";
 const DESCRIPTION =
-  "A marketing engine is the set of systems that decide what marketing makes, for whom, and whether it produced pipeline. The three layers, how to build one, and a five-question test.";
+  "A marketing engine is the set of systems that decide what marketing makes, for whom, and whether it produced pipeline. Three layers, a five-question test.";
 const URL = "https://neelythomson.com/marketing-engine";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

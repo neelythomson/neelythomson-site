@@ -5,14 +5,14 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import Byline from "@/components/Byline";
 import ReadNext from "@/components/ReadNext";
 
-const TITLE = "Ten Questions About the Marketing You Inherited: A One-Page List for a New CEO";
+const TITLE = "Ten Questions About the Marketing You Inherited as CEO";
 const DESCRIPTION =
-  "A free one-page list for a CEO in the first ninety days. Ten yes-or-no questions about the marketing function you inherited: the number it owns, the lead definition, tracking, spend, the team, AI use, approvals, and whether the work keeps running.";
+  "A free one-page list for a CEO's first ninety days: ten yes-or-no questions about the marketing function you inherited, from lead definition to AI use.";
 const URL = "https://neelythomson.com/inherited-marketing";
 const PUBLISHED = "2026-11-30";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

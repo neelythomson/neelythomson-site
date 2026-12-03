@@ -7,15 +7,15 @@ import Byline from "@/components/Byline";
 import Figures, { type Figure } from "@/components/Figures";
 import PageFaq from "@/components/PageFaq";
 
-const TITLE = "Fractional CMO vs Full-Time CMO vs Build Then Hire: The 2026 Guide";
+const TITLE = "Fractional CMO vs Full-Time CMO vs Build Then Hire (2026)";
 const DESCRIPTION =
-  "Three ways to get marketing leadership at a B2B software company: a full-time CMO, a fractional CMO on retainer, or building the function first and hiring into it. Year-one cost from third-party benchmarks, time to start, what is left when it ends, and when each is right.";
+  "Three ways to get marketing leadership at a B2B software company: a full-time CMO, a fractional CMO, or build first and hire into it. Cost, speed and fit.";
 const URL = "https://neelythomson.com/fractional-cmo-vs-full-time";
 const PUBLISHED = "2026-09-02";
 const UPDATED = "2026-11-16";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

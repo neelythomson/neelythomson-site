@@ -8,14 +8,14 @@ import CopyPosting from "@/components/CopyPosting";
 import ReadNext from "@/components/ReadNext";
 import data from "@/data/posting-scorecard.json";
 
-const TITLE = "Marketing Leader Job Posting Scorecard: Ten Lines to Check Before It Goes Live";
+const TITLE = "Marketing Leader Job Posting Scorecard: Ten Lines to Check";
 const DESCRIPTION =
-  "A free ten-line scorecard for a Head of Marketing, VP of Marketing or first marketing hire posting. Tick what is true, see what to change for every line that is not, copy an example posting, and take three questions into the final round.";
+  "A free ten-line scorecard for a Head of Marketing, VP of Marketing or first marketing hire posting. Tick what is true and see what to change.";
 const URL = "https://neelythomson.com/scorecard";
 const PUBLISHED = "2026-11-13";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

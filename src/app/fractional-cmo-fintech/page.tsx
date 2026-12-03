@@ -7,13 +7,13 @@ import Byline from "@/components/Byline";
 
 const TITLE = "Fractional CMO for Fintech: Built to Pass Compliance Review";
 const DESCRIPTION =
-  "Fractional CMO for fintech and payments companies. Legal inside the workflow, one lead definition, AI with guardrails. 60% less manual campaign work under NACHA and CFPB.";
+  "Fractional CMO for fintech and payments. Legal inside the workflow, one lead definition, AI with guardrails. 60% less manual work under NACHA and CFPB.";
 const URL = "https://neelythomson.com/fractional-cmo-fintech";
 const PUBLISHED = "2026-09-02T12:00:00-05:00";
 const MODIFIED = "2026-11-16T12:00:00-05:00";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

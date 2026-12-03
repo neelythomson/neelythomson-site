@@ -9,11 +9,11 @@ import PageFaq from "@/components/PageFaq";
 
 const TITLE = "The Marketing Diagnostic: A Two-Week B2B Marketing Audit";
 const DESCRIPTION =
-  "A two-week, fixed-fee audit of a B2B company's marketing stack, funnel, and team. You get a findings document, a board one-pager, and a priced proposal for what to build first.";
+  "A two-week, fixed-fee audit of a B2B company's marketing stack, funnel and team. You get a findings document, a board one-pager and a priced proposal.";
 const URL = "https://neelythomson.com/diagnostic";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

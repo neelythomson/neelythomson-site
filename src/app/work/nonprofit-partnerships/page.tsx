@@ -4,7 +4,7 @@ import CaseStudy, { getCaseStudy } from "@/components/CaseStudy";
 const c = getCaseStudy("nonprofit-partnerships");
 
 export const metadata: Metadata = {
-  title: c.metaTitle,
+  title: { absolute: c.metaTitle },
   description: c.description,
   alternates: { canonical: "https://neelythomson.com/work/nonprofit-partnerships" },
   openGraph: {

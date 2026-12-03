@@ -7,7 +7,7 @@ import { caseStudies } from "@/components/CaseStudy";
 
 const TITLE = "Work: Three Marketing Engines, Three Budgets";
 const DESCRIPTION =
-  "Three case studies with numbers: an AI marketing engine under NACHA and CFPB, a B2B partnership engine inside a $70M nonprofit, and enterprise ABM on a lean budget.";
+  "Three case studies with numbers: an AI marketing engine under NACHA and CFPB, a B2B partnership engine in a $70M nonprofit, and enterprise ABM.";
 
 export const metadata: Metadata = {
   title: TITLE,

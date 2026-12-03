@@ -7,13 +7,13 @@ import Byline from "@/components/Byline";
 
 const TITLE = "Fractional CMO for Credit Unions and Credit Union Fintechs";
 const DESCRIPTION =
-  "A fractional CMO for credit unions and the CUSOs and fintechs that sell to them. Fixed-fee builds: compliance inside the workflow, and proof of which channels produce loans.";
+  "A fractional CMO for credit unions and the CUSOs and fintechs that sell to them. Compliance inside the workflow, and proof of which channels produce loans.";
 const URL = "https://neelythomson.com/fractional-cmo-credit-unions";
 const PUBLISHED = "2026-11-02T12:00:00-05:00";
 const MODIFIED = "2026-11-30T12:00:00-05:00";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {

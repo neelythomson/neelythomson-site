@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!essay) return {};
   const url = `https://neelythomson.com/writing/${essay.slug}`;
   return {
-    title: essay.title,
+    title: { absolute: essay.title },
     description: essay.dek,
     alternates: { canonical: url },
     openGraph: {
