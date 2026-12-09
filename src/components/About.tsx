@@ -27,10 +27,6 @@ export default function About() {
             acquired.
           </p>
           <p className="mt-4 text-base leading-[1.68] text-muted">
-            Now I do this for software startups, before the first marketing
-            hire or after it. Most of my work is in regulated software.
-          </p>
-          <p className="mt-4 text-base leading-[1.68] text-muted">
             I also run{" "}
             <TrackedLink
               event="signed_off_click"
@@ -44,6 +40,18 @@ export default function About() {
             </TrackedLink>
             , which writes customer stories for regulated software companies
             and traces every figure and quote to its source.
+          </p>
+          <p className="mt-8 border-t border-rule pt-5 text-[13.5px] leading-[1.7] text-muted">
+            <span className="label mr-3">Where I&apos;ve done this work</span>
+            stable/kernel <span className="mx-1">&middot;</span> LeadLife Solutions{" "}
+            <span className="mx-1">&middot;</span> PGi <span className="mx-1">&middot;</span> Socialvest{" "}
+            <span className="mx-1">&middot;</span> Pfizer Animal Health (now Zoetis).{" "}
+            <a
+              href="/work#named"
+              className="border-b border-accent pb-px text-ink transition-colors hover:text-accent"
+            >
+              What I built at each
+            </a>
           </p>
         </div>
 

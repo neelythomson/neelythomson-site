@@ -4,10 +4,7 @@ import { useEffect, useState } from "react";
 
 const navLinks = [
   { label: "How it works", href: "/#engine" },
-  { label: "Packages", href: "/#packages" },
-  { label: "The Marketing Engine", href: "/marketing-engine" },
   { label: "Work", href: "/work" },
-  { label: "FAQ", href: "/faq" },
   { label: "About", href: "/about" },
 ];
 
