@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import StartCta from "@/components/StartCta";
+import SessionOffer from "@/components/SessionOffer";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -488,6 +489,7 @@ export default function FirstMarketingHire() {
               scoreboard, finished before the posting goes up. You run the
               search. The hire inherits the function.
             </p>
+            <SessionOffer place="first-marketing-hire" className="mt-10" />
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
               <StartCta place="first-marketing-hire" />
               <a href="/before-you-hire" className="border-b border-accent pb-0.5 text-sm font-medium text-ink transition-colors hover:text-accent">
