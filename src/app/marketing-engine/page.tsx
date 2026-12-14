@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import Byline from "@/components/Byline";
 import Phases from "@/components/Phases";
 import Keeps from "@/components/Keeps";
+import EngineFramework from "@/components/EngineFramework";
 
 const TITLE = "What Is a Marketing Engine? Three Layers, How to Build One";
 const DESCRIPTION =
@@ -115,7 +116,7 @@ const jsonLd = {
       description: DESCRIPTION,
       url: URL,
       datePublished: "2026-09-02T12:00:00-05:00",
-      dateModified: "2026-11-30T12:00:00-05:00",
+      dateModified: "2026-12-14T12:00:00-05:00",
       image: [`${URL}/opengraph-image`],
       author: { "@id": "https://neelythomson.com/#person" },
       publisher: { "@id": "https://neelythomson.com/#person" },
@@ -177,7 +178,7 @@ export default function MarketingEngine() {
               pipeline, why sales and marketing argue about lead credit, and why
               the AI tools that were supposed to help made the queue longer.
             </p>
-            <Byline date="2026-11-30" label="Updated" className="mt-6" />
+            <Byline date="2026-12-14" label="Updated" className="mt-6" />
             <ReadNext
               className="mt-8"
               next={{
@@ -196,30 +197,54 @@ export default function MarketingEngine() {
 
         <section className="border-t border-rule bg-band px-6 pt-20 pb-20 sm:px-10 sm:pt-24 sm:pb-24">
           <div className="mx-auto max-w-[960px]">
-            <p className="label mb-8">The three layers</p>
-            <svg viewBox="0 0 960 330" className="w-full" role="img" aria-label="Three stacked layers: the strategy layer points the engine, the operating system runs it, the optimization loop makes it cheaper per opportunity and feeds back into strategy.">
-              <defs>
-                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                  <path d="M 0 0 L 10 5 L 0 10 z" fill="#b33a24" />
-                </marker>
-              </defs>
-              {[
-                { y: 10, n: "01", t: "The strategy layer", v: "points it", items: "ICP and subsegments · go-to-market per business unit · positioning and messaging · channel bets with kill and scale criteria" },
-                { y: 120, n: "02", t: "The operating system", v: "runs it", items: "one lead definition · scoring and routing · the sales SLA · AI production process · intake queue · weekly cadence" },
-                { y: 230, n: "03", t: "The optimization loop", v: "makes it cheaper", items: "pipeline per dollar by channel · one scoreboard · quarterly budget reallocation · board one-pager" },
-              ].map((l) => (
-                <g key={l.n}>
-                  <rect x="0" y={l.y} width="860" height="86" fill="#fbfaf8" stroke="#e7e4de" />
-                  <text x="20" y={l.y + 26} fontFamily="Inter, system-ui, sans-serif" fontSize="10.5" letterSpacing="1.6" fill="#706c65">{l.n}</text>
-                  <text x="20" y={l.y + 50} fontFamily="Newsreader, Georgia, serif" fontSize="22" fill="#1a1917">{l.t}<tspan fontStyle="italic" fill="#b33a24"> {l.v}</tspan></text>
-                  <text x="20" y={l.y + 72} fontFamily="Inter, system-ui, sans-serif" fontSize="12" fill="#6b6862">{l.items}</text>
-                </g>
-              ))}
-              <line x1="430" y1="97" x2="430" y2="118" stroke="#b33a24" strokeWidth="1.5" markerEnd="url(#arrow)" />
-              <line x1="430" y1="207" x2="430" y2="228" stroke="#b33a24" strokeWidth="1.5" markerEnd="url(#arrow)" />
-              <path d="M 860 273 L 912 273 L 912 53 L 862 53" fill="none" stroke="#b33a24" strokeWidth="1.5" markerEnd="url(#arrow)" />
-              <text x="932" y="163" fontFamily="Inter, system-ui, sans-serif" fontSize="10.5" letterSpacing="1.2" fill="#706c65" transform="rotate(90 932 163)" textAnchor="middle">FEEDS BACK</text>
-            </svg>
+            <p className="label mb-8">The framework <span className="mx-0.5">·</span> <span className="text-accent">three layers</span></p>
+            <h2 className="display-sm mb-7 max-w-[24ch] text-[clamp(1.9rem,3.4vw,2.9rem)]">
+              Three layers, built in order, owned by your team.
+            </h2>
+            <p className="measure mb-11 text-base leading-[1.68] text-muted">
+              This is the framework I build every marketing function on. Each
+              layer has a short list of things that get built, a set of
+              documents you own when it is done, and a place it has already
+              worked.
+            </p>
+            <EngineFramework />
+          </div>
+        </section>
+
+        <section id="starting-points" className="scroll-mt-20 border-t border-rule px-6 pt-20 pb-16 sm:px-10 sm:pt-24 sm:pb-20">
+          <div className="mx-auto max-w-[960px]">
+            <p className="label mb-8">Two starting points</p>
+            <h2 className="display-sm mb-7 max-w-[24ch] text-[clamp(1.9rem,3.4vw,2.9rem)]">
+              The same three layers, whether or not you have a marketer yet.
+            </h2>
+            <div className="mt-9 grid gap-x-12 gap-y-8 sm:grid-cols-2">
+              <div className="border-t border-rule pt-4">
+                <p className="label mb-2">Before your first marketing hire</p>
+                <p className="text-[14.5px] leading-[1.65] text-muted">
+                  Design the function, then hire the person who runs it. In six
+                  weeks the First Hire Plan sets the strategy layer (the role
+                  and its level, the twelve-month plan, the budget) and the
+                  three pieces of the other two layers a new hire cannot start
+                  without: one lead definition with the sales SLA, the stack,
+                  and the scoreboard. Your hire inherits it and builds the rest.
+                </p>
+                <p className="mt-3 text-[13.5px]">
+                  <a href="/first-hire-plan" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">The First Hire Plan</a>
+                </p>
+              </div>
+              <div className="border-t border-rule pt-4">
+                <p className="label mb-2">With a marketer in place</p>
+                <p className="text-[14.5px] leading-[1.65] text-muted">
+                  Find the missing layer, then build it. The Diagnostic takes
+                  two weeks and says which layer is costing you pipeline. The
+                  Marketing Engine builds all three in about ninety days, in
+                  your tools, with your operator beside me.
+                </p>
+                <p className="mt-3 text-[13.5px]">
+                  <a href="/diagnostic" className="border-b border-accent pb-px text-ink transition-colors hover:text-accent">How the Diagnostic runs</a>
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
