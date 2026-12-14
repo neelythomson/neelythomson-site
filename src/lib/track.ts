@@ -9,6 +9,7 @@ export type EventName =
   | "form_error"
   | "case_study_pdf"
   | "scorecard_pdf"
+  | "framework_pdf"
   | "email_click"
   | "linkedin_click"
   | "essay_outbound"
