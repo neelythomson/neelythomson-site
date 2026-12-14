@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import StartCta from "@/components/StartCta";
+import SessionOffer from "@/components/SessionOffer";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -291,6 +292,7 @@ export default function WhatTheyInherit() {
               </a>
               .
             </p>
+            <SessionOffer place="what-they-inherit" className="mt-10" />
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
               <StartCta place="what-they-inherit" />
             </div>
