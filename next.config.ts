@@ -61,6 +61,9 @@ const nextConfig: NextConfig = {
       // /hiring-scorecard. Temporary redirects so the tags can change.
       { source: "/posting-scorecard", destination: "/scorecard?utm_source=lemlist&utm_medium=email&utm_campaign=outbound", permanent: false },
       { source: "/hiring-scorecard", destination: "/scorecard?utm_source=linkedin&utm_medium=message&utm_campaign=outbound", permanent: false },
+      // The follow-up email in the founder campaigns links the role-level
+      // page through this plain address so the visit shows up as email.
+      { source: "/head-or-manager", destination: "/head-of-marketing-vs-marketing-manager?utm_source=lemlist&utm_medium=email&utm_campaign=outbound", permanent: false },
       // Two URLs people and crawlers guess at.
       { source: "/privacy-policy", destination: "/privacy", permanent: true },
       { source: "/what-gets-built", destination: "/marketing-engine", permanent: true },
